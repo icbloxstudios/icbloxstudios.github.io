@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICBLOX Studio Production</title>
+<meta name="description" content="A private Windows application that makes original animated stories and reads the statistics of the YouTube channel @ICBLOXStudios.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315201e'/%3E%3Crect x='7' y='9' width='18' height='16' rx='2' fill='%235cc9b1'/%3E%3Crect x='11' y='14' width='3' height='5' fill='%230e1514'/%3E%3Crect x='18' y='14' width='3' height='5' fill='%230e1514'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><strong><a href="./">ICBLOX Studio Production</a></strong><nav aria-label="Pages"><a href="./">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></div></header>
+<main class="wrap">
+<div class="hero">
+<h1>ICBLOX Studio Production</h1>
+<p class="lead">A Windows application that makes original animated horror stories and shows its owner how the videos do on YouTube.</p>
+<p>It runs on one computer and serves one YouTube channel, <a href="https://www.youtube.com/@ICBLOXStudios">@ICBLOXStudios</a>. It is not offered to the public, and there is no account to create here.</p>
+<figure><img src="scene.jpg" width="1600" height="900" alt="Two block-style brothers in a dark, foggy forest. The older one holds a lantern."><figcaption>A frame from an original scene that was animated and rendered with the application.</figcaption></figure>
+</div>
+
+<h2>What the application does</h2>
+<div class="steps">
+<div><h3>Animates stories</h3><p>It turns a finished script into animated scenes, voices, sound and video files with free programs on the owner's computer.</p></div>
+<div><h3>Checks the result</h3><p>It measures picture, movement, speech and loudness, and repairs or reports technical faults.</p></div>
+<div><h3>Reads channel statistics</h3><p>Once a day it reads the numbers of the owner's channel from YouTube and turns them into a private report.</p></div>
+<div><h3>Prepares releases</h3><p>It prepares titles, descriptions, subtitles and a calendar. The owner approves each release package.</p></div>
+</div>
+
+<h2>Why it asks for access to a Google account</h2>
+<p>The application uses YouTube API Services. The owner signs in on Google's own page, and the application never sees the password.</p>
+<div class="table"><table>
+<thead><tr><th>Permission</th><th>What it is used for</th><th>State</th></tr></thead>
+<tbody>
+<tr><td>View your YouTube account<br><code>youtube.readonly</code></td><td>Confirm that the right channel is connected, and list its videos with their title, length, visibility, release time, views, likes and comment counts.</td><td>In use, read only</td></tr>
+<tr><td>View YouTube Analytics reports for your YouTube content<br><code>yt-analytics.readonly</code></td><td>Show views, watch time, audience retention, traffic sources, countries, subscribers and thumbnail click rate in the private report.</td><td>In use, read only</td></tr>
+<tr><td>Manage your YouTube videos<br><code>youtube.force-ssl</code></td><td>Upload a finished video, its subtitles and thumbnail, after the owner has approved the release.</td><td>Built, switched off. It needs a separate sign-in</td></tr>
+</tbody></table></div>
+<p>The data is stored on the owner's computer. It is not sold, and it is not used for advertising. The <a href="privacy.html">Privacy Policy</a> explains what is stored, for how long, who can receive it, and how to delete it.</p>
+
+<h2>Contact</h2>
+<p>Write to the developer at the support email address that Google shows when you select the name ICBLOX Studio Production on the sign-in page. General questions can also be asked on the <a href="https://github.com/icbloxstudios/icbloxstudios.github.io/issues">public questions page of this website</a>. Please do not post personal data, passwords or tokens there.</p>
+</main>
+<footer><div class="wrap"><p>ICBLOX Studio Production is made by the owner of the YouTube channel <a href="https://www.youtube.com/@ICBLOXStudios">@ICBLOXStudios</a>.</p><p>It is an independent project. It is not made, sponsored or endorsed by YouTube, Google or Roblox Corporation.</p><p><a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>, December 25, 2026</p></div></footer>
+</body>
+</html>
